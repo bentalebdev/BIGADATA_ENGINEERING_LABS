@@ -1,0 +1,4 @@
+lab3_mapreduce\Main.class
+lab3_mapreduce\WordCount.class
+lab3_mapreduce\IntSumReducer.class
+lab3_mapreduce\TokenizerMapper.class
